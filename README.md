@@ -38,5 +38,4 @@ KAFRI Fisheries Dictionary는 **한국어업사전**의 디지털 형태로,
 
 ## 라이센스
 
-- 이 프로젝트는 [MIT 라이센스](https://opensource.org/licenses/MIT) 하에 제공됩니다.
-
+- 이 프로젝트는 [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/) 하에 제공됩니다.
